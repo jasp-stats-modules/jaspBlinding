@@ -495,7 +495,7 @@
     },
     "jaspBase": {
       "Package": "jaspBase",
-      "Version": "0.20.7",
+      "Version": "0.20.9",
       "Source": "GitHub",
       "Requirements": [
         "cli",
@@ -522,7 +522,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspBase",
-      "RemoteSha": "e493e11c7f4db4a62125271b63ffd837f1c6726d"
+      "RemoteSha": "82219ae3a95022da2ec9eff3482f83edcc24923c"
     },
     "jaspGraphs": {
       "Package": "jaspGraphs",
@@ -548,7 +548,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspGraphs",
-      "RemoteSha": "acb012951f6faffe7aed0cabd2b29647db4879fc"
+      "RemoteSha": "dbfed0bee84337a700a10f2fb3277db4722715af"
     },
     "jquerylib": {
       "Package": "jquerylib",
